@@ -1,16 +1,21 @@
-﻿{
-  "": "https://ui.shadcn.com/schema.json",
-  "style": "default",
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york-v4",
   "rsc": true,
   "tsx": true,
   "tailwind": {
-    "config": "tailwind.config.js",
+    "config": "",
     "css": "src/app/globals.css",
-    "baseColor": "slate",
-    "cssVariables": true
+    "baseColor": "neutral",
+    "cssVariables": true,
+    "prefix": ""
   },
+  "iconLibrary": "lucide",
   "aliases": {
     "components": "@/shared/ui",
-    "utils": "@/shared/lib/utils"
+    "utils": "@/shared/lib/utils",
+    "ui": "@/shared/ui",
+    "lib": "@/shared/lib",
+    "hooks": "@/shared/hooks"
   }
 }
